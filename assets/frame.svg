@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <path fill="#1c1017" d="M2 0h20v1h1v1h1v20h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/>
+  <path fill="#743a32" d="M2 1h20v1h1v20h-1v1H2v-1H1V2h1z"/>
+  <path fill="#b86640" d="M2 1h19v2h2v17h-2v2H3v-2H1V2h1z"/>
+  <path fill="#e8a05f" d="M3 1h18v1H3zM1 3h1v17H1zM3 20h18v1H3z"/>
+  <path fill="#67342f" d="M3 3h18v18H3z"/>
+  <path fill="#3e2023" d="M4 4h16v16H4z"/>
+  <path fill="#cf8051" d="M3 20h18v1H3zM20 4h1v16h-1z"/>
+  <g id="bolt">
+    <path fill="#492123" d="M2 1h2v1h1v2H4v1H2V4H1V2h1z"/>
+    <path fill="#ffbe54" d="M2 2h2v2H2z"/>
+    <path fill="#fff3b3" d="M2 2h1v1H2z"/>
+    <path fill="#ca693a" d="M3 3h1v1H3z"/>
+  </g>
+  <use href="#bolt" x="18"/>
+  <use href="#bolt" y="18"/>
+  <use href="#bolt" x="18" y="18"/>
+</svg>
